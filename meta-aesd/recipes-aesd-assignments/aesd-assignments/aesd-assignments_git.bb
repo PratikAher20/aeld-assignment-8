@@ -8,7 +8,7 @@ SRC_URI = "git://github.com/PratikAher20/aeld-assignment-3-and-later.git;protoco
 
 PV = "1.0+git${SRCPV}"
 # TODO: set to reference a specific commit hash in your assignment repo
-SRCREV = "c940df87f07db637cb217abab028ddb665624e2c"
+SRCREV = "e6e5a8b0d2574c75e146cdab70877770c2e07f9c"
 
 S = "${UNPACKDIR}/${BP}/server"
 
